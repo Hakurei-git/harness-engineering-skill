@@ -1,0 +1,4 @@
+interface:
+  display_name: "Harness Engineering"
+  short_description: "Design agent-readable repos, tools, docs, and feedback loops."
+  default_prompt: "Use $harness-engineering to assess this repository and propose changes that make Codex more reliable end to end."
